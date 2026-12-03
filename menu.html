@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary-container":"#a0f399","on-background":"#281810","on-secondary-fixed":"#002204","on-tertiary-fixed-variant":"#4c4640","surface-container-highest":"#fcdcce","on-primary-fixed-variant":"#7d2d00","on-error":"#ffffff","secondary-fixed":"#a3f69c","tertiary-container":"#746d66","on-secondary-container":"#217128","surface-container-high":"#ffe2d7","tertiary":"#5b554f","on-secondary-fixed-variant":"#005312","on-surface":"#281810","on-primary-fixed":"#360f00","primary-fixed":"#ffdbcd","primary":"#943904","error":"#ba1a1a","on-secondary":"#ffffff","outline":"#8a7269","on-primary-container":"#ffeee8","secondary-fixed-dim":"#88d982","inverse-surface":"#3f2c23","primary-container":"#b4501e","inverse-on-surface":"#ffede6","inverse-primary":"#ffb596","on-tertiary":"#ffffff","surface":"#fff8f6","primary-fixed-dim":"#ffb596","outline-variant":"#ddc1b6","on-error-container":"#93000a","error-container":"#ffdad6","surface-container-lowest":"#ffffff","surface-container-low":"#fff1eb","surface-container":"#ffeae1","tertiary-fixed-dim":"#cec5bd","secondary":"#1b6d24","surface-variant":"#fcdcce","on-tertiary-container":"#fbf0e8","surface-bright":"#fff8f6","on-primary":"#ffffff","on-surface-variant":"#56423a","surface-dim":"#f3d3c6","tertiary-fixed":"#ebe1d9","surface-tint":"#a0410e","background":"#fff8f6","on-tertiary-fixed":"#1f1b16"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-sm":"0.5rem","margin":"1rem","space-xs":"0.25rem","gutter":"1rem","space-lg":"1rem","space-xl":"1.5rem","space-md":"0.75rem"},fontFamily:{"body-lg":["Inter"],"num-keypad":["Inter"],"label-sm":["Inter"],"headline-lg":["Inter"],"body-sm":["Inter"],"label-touch-lg":["Inter"],"body-md":["Inter"],"headline-md":["Inter"],"label-touch-md":["Inter"],"display-currency":["Inter"],"headline-sm":["Inter"]},fontSize:{"body-lg":["17px",{"lineHeight":"24px","fontWeight":"500"}],"num-keypad":["28px",{"lineHeight":"32px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"label-touch-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"600"}],"label-touch-md":["15px",{"lineHeight":"20px","fontWeight":"600"}],"display-currency":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}]}}}}</script><script defer="" src="app.js"></script></head><body class="bg-surface font-body-md text-on-surface select-none" data-page="menu"><div class=""><main class="relative w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<div class="px-margin pt-space-md pb-28 flex flex-col gap-space-lg max-w-[1240px] mx-auto w-full">
+
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-lowest p-space-xs rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs overflow-x-auto">
+<button class="h-14 px-space-xl rounded-lg font-label-touch-md text-label-touch-md text-on-surface-variant hover:bg-surface-container transition-colors flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[22px]">bakery_dining</span>
+          Morning
+        </button>
+<button class="h-14 px-space-xl rounded-lg font-label-touch-md text-label-touch-md bg-primary-container text-on-primary shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+          Déjeuner
+        </button>
+<button class="h-14 px-space-xl rounded-lg font-label-touch-md text-label-touch-md text-on-surface-variant hover:bg-surface-container transition-colors flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[22px]">dinner_dining</span>
+          Dîner
+        </button>
+<button class="h-14 px-space-xl rounded-lg font-label-touch-md text-label-touch-md text-on-surface-variant hover:bg-surface-container transition-colors flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[22px]">water_drop</span>
+          Boissons &amp; Eau
+        </button>
+</div>
+<div class="relative flex items-center min-w-[260px] flex-1 sm:flex-none">
+<span class="material-symbols-outlined absolute left-space-md text-on-surface-variant text-[22px]">search</span>
+<input class="w-full h-14 pl-12 pr-space-md bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 rounded-lg text-body-md font-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Rechercher un mets, condiment..." type="text"/>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col md:flex-row items-stretch">
+<div class="relative md:w-5/12 h-64 md:h-auto min-h-[240px]">
+<img class="w-full h-full object-cover" data-alt="Savory Ivorian Kedjenou chicken stew in a traditional clay terracotta pot, slow cooked chicken pieces with tomatoes, ginger, and aromatic village herbs, steam softly rising, photorealistic culinary studio lighting warm tones" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute top-space-md left-space-md bg-secondary text-on-secondary px-space-md py-1.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Spécialité du Chef</span>
+</div>
+<div class="absolute bottom-space-md left-space-md bg-surface-container-lowest/90 backdrop-blur-sm text-secondary px-space-sm py-1 rounded-md flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm">Disponible immédiatement</span>
+</div>
+</div>
+<div class="md:w-7/12 p-space-xl flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm flex-wrap">
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-widest">Mijoté Ancestral</span>
+<span class="font-headline-lg text-headline-lg text-primary-container">4 500 FCFA</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Plat du jour : Kédjenou de poulet</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Mijoté traditionnel à l’étouffée dans son canari en terre cuite, légumes frais fondants, piments végétariens parfumés et épices fines du terroir ivoirien. Servi très chaud avec riz blanc ou attiéké tendre.
+          </p>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs flex-wrap">
+<button class="h-14 px-space-xl bg-primary-container text-on-primary rounded-lg font-label-touch-lg text-label-touch-lg flex items-center gap-space-sm active:scale-[0.98] transition-transform shadow-sm" type="button">
+<span class="material-symbols-outlined text-[22px]">add_circle</span>
+            Ajouter au panier +
+          </button>
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+<span class="font-body-sm text-body-sm">Temps estimé : 8 min</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Mets Populaires &amp; Grillades</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">5 options disponibles</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md">
+
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col justify-between">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Platter of grilled sea bream fish with golden attieke cassava couscous, sliced fresh red tomatoes, onions, lime wedge and green spicy sauce, high gastronomy West African presentation" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute bottom-space-xs right-space-xs bg-surface-container-lowest/95 px-space-md py-1 rounded-md text-primary font-label-touch-md text-label-touch-md shadow-sm">
+              3 500 FCFA
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md flex-1 justify-between">
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Attiéké poisson braisé</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Dorade fraîche marinée et braisée au feu de bois, accompagnée de semoule de manioc huilée et condiments pimentés.</p>
+</div>
+<button class="w-full h-14 bg-surface-container hover:bg-surface-container-high text-primary font-label-touch-md text-label-touch-md rounded-lg flex items-center justify-center gap-space-xs active:bg-primary-container active:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+              Ajouter +
+            </button>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col justify-between">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Tender roasted golden chicken thigh served alongside crispy caramelized fried sweet plantain alloco cubes with spicy homemade tomato dip on a warm ceramic dish" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute bottom-space-xs right-space-xs bg-surface-container-lowest/95 px-space-md py-1 rounded-md text-primary font-label-touch-md text-label-touch-md shadow-sm">
+              3 000 FCFA
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md flex-1 justify-between">
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Alloco poulet</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Bananes plantains mûres frites bien dorées et croustillantes, quart de poulet fermier rôti, jus aux oignons caramélisés.</p>
+</div>
+<button class="w-full h-14 bg-surface-container hover:bg-surface-container-high text-primary font-label-touch-md text-label-touch-md rounded-lg flex items-center justify-center gap-space-xs active:bg-primary-container active:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+              Ajouter +
+            </button>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col justify-between">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Smooth pounded plantain and cassava foutou ball in rich orange red palm nut seed sauce with beef chunk, traditional African soup bowl aesthetic, vibrant presentation" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute bottom-space-xs right-space-xs bg-surface-container-lowest/95 px-space-md py-1 rounded-md text-primary font-label-touch-md text-label-touch-md shadow-sm">
+              4 000 FCFA
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md flex-1 justify-between">
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Foutou sauce graine</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Boule onctueuse de banane pilée baignée dans une sauce graine de palme veloutée et mijotée avec viande de bœuf tendre.</p>
+</div>
+<button class="w-full h-14 bg-surface-container hover:bg-surface-container-high text-primary font-label-touch-md text-label-touch-md rounded-lg flex items-center justify-center gap-space-xs active:bg-primary-container active:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+              Ajouter +
+            </button>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col justify-between">
+<div class="relative h-48 w-full bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Savory West African Jollof Riz Gras cooked in rich spiced tomato sauce with vegetables, carrots, cabbage wedges and braised meat, warm overhead natural food photography" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute bottom-space-xs right-space-xs bg-surface-container-lowest/95 px-space-md py-1 rounded-md text-primary font-label-touch-md text-label-touch-md shadow-sm">
+              2 500 FCFA
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md flex-1 justify-between">
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Riz gras</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Riz parfumé cuit à cœur dans son bouillon de tomates fraîches, carottes croquantes, chou doux et épices douces.</p>
+</div>
+<button class="w-full h-14 bg-surface-container hover:bg-surface-container-high text-primary font-label-touch-md text-label-touch-md rounded-lg flex items-center justify-center gap-space-xs active:bg-primary-container active:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+              Ajouter +
+            </button>
+</div>
+</div>
+
+<div class="bg-surface-container-low rounded-xl shadow-none overflow-hidden flex flex-col justify-between opacity-70">
+<div class="relative h-48 w-full bg-surface-container-high">
+<img class="w-full h-full object-cover grayscale contrast-75" data-alt="Traditional spinach and leafy gboma stew served with smoked fish in rustic bowl, muted soft tones" src="assets/food/poisson-igname.jpg"/>
+<div class="absolute inset-0 bg-surface-dim/40 flex items-center justify-center">
+<span class="bg-error text-on-error px-space-md py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">block</span>
+                Épuisé
+              </span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md flex-1 justify-between">
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface-variant">Sauce feuille &amp; Gboma</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Feuilles fraîches de gboma pilées, poisson fumé de lagune et pâte d'arachide. Victime de son succès ce midi.</p>
+</div>
+<button class="w-full h-14 bg-surface-container-high text-outline cursor-not-allowed font-label-touch-md text-label-touch-md rounded-lg flex items-center justify-center gap-space-xs" disabled="" type="button">
+<span class="material-symbols-outlined text-[20px]">do_not_disturb_on</span>
+              Indisponible
+            </button>
+</div>
+</div>
+
+<div class="bg-surface-container rounded-xl p-space-lg flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[28px]">ramen_dining</span>
+</div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ajoutez des portions d'attiéké d'or, alloco d'appoint, piment noir poyo ou sauce tomate maison à votre commande.</p>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="fixed bottom-0 left-28 right-0 h-20 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_-4px_16px_rgba(43,26,18,0.08)] z-40 px-margin flex items-center justify-between">
+
+<button class="h-14 px-space-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-touch-md text-label-touch-md rounded-xl flex items-center gap-space-sm active:scale-95 transition-all" id="btn-serveur" type="button">
+<span class="material-symbols-outlined text-primary text-[24px]">notifications_active</span>
+<span>Appeler un serveur</span>
+</button>
+
+<div class="hidden font-body-sm text-body-sm bg-secondary-container text-on-secondary-container px-space-md py-space-xs rounded-full items-center gap-1 shadow-sm" id="toast-notif">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Serveur prévenu pour la Table 05</span>
+</div>
+
+<button class="h-14 px-space-xl bg-primary-container text-on-primary hover:bg-primary rounded-xl font-label-touch-lg text-label-touch-lg flex items-center gap-space-md shadow-md active:scale-95 transition-all" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+<span id="label-panier">Panier (2)</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary/60"></span>
+<span id="total-panier">6 500 FCFA</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</main></div></body></html>

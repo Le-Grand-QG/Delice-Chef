@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary":"#ffffff","on-error-container":"#93000a","secondary-container":"#a0f399","tertiary-container":"#746d66","on-background":"#281810","inverse-on-surface":"#ffede6","on-tertiary-fixed-variant":"#4c4640","outline":"#8a7269","secondary-fixed":"#a3f69c","tertiary-fixed":"#ebe1d9","primary-fixed-dim":"#ffb596","on-primary-fixed-variant":"#7d2d00","background":"#fff8f6","surface-container-high":"#ffe2d7","on-primary-container":"#ffeee8","surface-container":"#ffeae1","on-secondary-fixed-variant":"#005312","on-secondary-container":"#217128","on-error":"#ffffff","inverse-primary":"#ffb596","error-container":"#ffdad6","surface-tint":"#a0410e","surface-dim":"#f3d3c6","inverse-surface":"#3f2c23","secondary":"#1b6d24","on-tertiary-container":"#fbf0e8","on-surface":"#281810","primary":"#943904","tertiary":"#5b554f","outline-variant":"#ddc1b6","on-primary":"#ffffff","tertiary-fixed-dim":"#cec5bd","secondary-fixed-dim":"#88d982","surface-container-lowest":"#ffffff","surface-container-highest":"#fcdcce","on-secondary":"#ffffff","error":"#ba1a1a","primary-fixed":"#ffdbcd","primary-container":"#b4501e","surface-container-low":"#fff1eb","surface-bright":"#fff8f6","surface-variant":"#fcdcce","on-primary-fixed":"#360f00","on-surface-variant":"#56423a","on-tertiary-fixed":"#1f1b16","surface":"#fff8f6","on-secondary-fixed":"#002204"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"1.5rem","space-md":"0.75rem","space-sm":"0.5rem","space-xs":"0.25rem","gutter":"1rem","margin":"1rem","space-lg":"1rem"},"fontFamily":{"headline-md":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"num-keypad":["Inter"],"label-sm":["Inter"],"headline-sm":["Inter"],"headline-lg":["Inter"],"body-sm":["Inter"],"label-touch-md":["Inter"],"display-currency":["Inter"],"label-touch-lg":["Inter"]},"fontSize":{"headline-md":["20px",{"lineHeight":"26px","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["17px",{"lineHeight":"24px","fontWeight":"500"}],"num-keypad":["28px",{"lineHeight":"32px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"label-touch-md":["15px",{"lineHeight":"20px","fontWeight":"600"}],"display-currency":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-touch-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}]}}}}</script><script defer="" src="app.js"></script></head><body class="bg-surface font-body-md text-on-surface antialiased select-none" data-page="encaissement"><div class=""><main class="relative bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1280px] mx-auto p-space-lg flex flex-col gap-space-lg">
+
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<button class="h-14 px-space-lg rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors active:scale-95 flex items-center gap-space-xs font-label-touch-md text-label-touch-md" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+<span>Annuler l'encaissement</span>
+</button>
+<div class="h-8 w-px bg-surface-container-high hidden sm:block"></div>
+
+</div>
+
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Total Addition</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">9 000 FCFA</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">point_of_sale</span>
+</div>
+</div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[28px]">payments</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Règlement en espèces</h2>
+</div>
+<span class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Espèces FCFA</span>
+</div>
+
+<div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Montant à payer</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Solde restant à régler</span>
+</div>
+<span class="font-display-currency text-display-currency text-on-surface font-extrabold tracking-tight">9 000 <span class="font-headline-md text-headline-md text-outline font-medium">FCFA</span></span>
+</div>
+
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary flex items-center justify-between">
+<span>Montant reçu du client</span>
+<span class="text-primary font-semibold">Touche directe ou billet</span>
+</label>
+<div class="relative bg-surface-container-high rounded-xl p-space-md flex items-center justify-between min-h-[64px]">
+<span class="material-symbols-outlined text-outline text-[24px]">input</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-currency text-display-currency text-primary-container font-extrabold tracking-tight" id="display-received">10 000</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant font-medium">FCFA</span>
+</div>
+</div>
+</div>
+
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Coupures rapides</span>
+<div class="grid grid-cols-4 gap-space-sm">
+<button class="cash-btn min-h-[56px] rounded-xl bg-surface-container-low hover:bg-surface-container-high active:bg-primary-container active:text-on-primary-container text-on-surface flex flex-col items-center justify-center p-space-xs transition-all shadow-sm" type="button">
+<span class="font-label-touch-md text-label-touch-md font-bold">9 000</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Appoint</span>
+</button>
+<button class="cash-btn min-h-[56px] rounded-xl bg-primary-container text-on-primary-container flex flex-col items-center justify-center p-space-xs transition-all shadow-sm" type="button">
+<span class="font-label-touch-md text-label-touch-md font-bold">10 000</span>
+<span class="font-label-sm text-label-sm opacity-90">Sélectionné</span>
+</button>
+<button class="cash-btn min-h-[56px] rounded-xl bg-surface-container-low hover:bg-surface-container-high active:bg-primary-container active:text-on-primary-container text-on-surface flex flex-col items-center justify-center p-space-xs transition-all shadow-sm" type="button">
+<span class="font-label-touch-md text-label-touch-md font-bold">15 000</span>
+<span class="font-label-sm text-label-sm text-outline">Billet</span>
+</button>
+<button class="cash-btn min-h-[56px] rounded-xl bg-surface-container-low hover:bg-surface-container-high active:bg-primary-container active:text-on-primary-container text-on-surface flex flex-col items-center justify-center p-space-xs transition-all shadow-sm" type="button">
+<span class="font-label-touch-md text-label-touch-md font-bold">20 000</span>
+<span class="font-label-sm text-label-sm text-outline">Billet</span>
+</button>
+</div>
+</div>
+
+<div class="mt-space-xs bg-secondary-container p-space-lg rounded-xl flex items-center justify-between text-on-secondary-container shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">price_change</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-touch-md text-label-touch-md font-bold tracking-tight">Monnaie à rendre</span>
+<span class="font-body-sm text-body-sm opacity-80">Rendre 1 billet de 1 000 FCFA</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-currency text-display-currency font-extrabold text-on-secondary-container" id="display-change">1 000</span>
+<span class="font-headline-sm text-headline-sm font-semibold opacity-90">FCFA</span>
+</div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Rappel de la commande</span>
+<span class="font-label-sm text-label-sm text-tertiary">4 articles • Table 05</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="flex items-center gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Traditional grilled braised tilapia fish served with ivory coast attieke cassava couscous on a dark plate, restaurant food photography, warm terracotta light" src="assets/food/poisson-igname.jpg"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-touch-md text-label-touch-md text-on-surface truncate">2x Attiéké poisson braisé</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold">7 000 FCFA (3 500 u.)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Two glasses of chilled homemade ruby red hibiscus bissap juice garnished with fresh mint leaves, soft warm Sahel ambient lighting, cafe aesthetic" src="assets/food/poisson-igname.jpg"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-touch-md text-label-touch-md text-on-surface truncate">2x Jus de bissap maison</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold">2 000 FCFA (1 000 u.)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+
+<div class="flex flex-col items-center text-center gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Sécurité &amp; Validation Serveur</h2>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Saisissez votre code PIN (Paul B. - 0042)</span>
+</div>
+
+<div class="bg-surface-container-low py-space-md px-space-lg rounded-xl flex items-center justify-center gap-space-md">
+<div class="w-4 h-4 rounded-full bg-primary transition-all scale-110" id="dot-1"></div>
+<div class="w-4 h-4 rounded-full bg-primary transition-all scale-110" id="dot-2"></div>
+<div class="w-4 h-4 rounded-full bg-primary transition-all scale-110" id="dot-3"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant transition-all" id="dot-4"></div>
+</div>
+
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs">
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">1</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">2</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">3</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">4</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">5</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">6</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">7</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">8</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">9</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-error-container text-on-error-container hover:opacity-90 active:scale-95 font-label-touch-md text-label-touch-md flex items-center justify-center shadow-sm transition-transform" type="button">
+<span>C</span>
+</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container-low hover:bg-surface-container-high active:scale-95 text-on-surface font-num-keypad text-num-keypad flex items-center justify-center shadow-sm transition-transform" type="button">0</button>
+<button class="min-h-[58px] h-14 rounded-xl bg-surface-container text-on-surface-variant hover:bg-surface-container-high active:scale-95 flex items-center justify-center shadow-sm transition-transform" type="button">
+<span class="material-symbols-outlined text-[24px]">backspace</span>
+</button>
+</div>
+
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full min-h-[64px] rounded-xl bg-secondary text-on-secondary hover:opacity-95 active:scale-[0.98] flex items-center justify-center gap-space-sm px-space-lg shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col items-start leading-tight">
+<span class="font-headline-sm text-headline-sm">Confirmer le paiement</span>
+<span class="font-label-sm text-label-sm opacity-90 font-normal">Valide l'addition et lance l'impression du ticket</span>
+</div>
+</button>
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main></div></body></html>

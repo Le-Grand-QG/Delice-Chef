@@ -1,0 +1,11 @@
+DéliceBon – maquettes Google rendues dynamiques (démo locale)
+
+DÉMARRER : ouvrir index.html (code serveur de démonstration : 1234).
+Parcours : index -> accueil -> menu -> plat -> panier -> paiement -> (reference | attente-especes -> encaissement) -> suivi -> recu -> evaluation -> accueil.
+Écran cuisine : cuisine.html (lien « Cuisine » en haut des écrans client). Administrateur : admin.html.
+Les données restent dans l'onglet du navigateur (rien n'est sauvegardé ailleurs). Internet est nécessaire au premier affichage (polices et styles Tailwind des maquettes Google).
+
+MODIFIER : tout le comportement est dans app.js ; le menu (plats, prix, photos) est la liste MENU au début de app.js ; les photos sont dans assets/food/.
+ÉDITEUR CONSEILLÉ : Visual Studio Code (gratuit) + extension « Live Server » ou « Live Preview » : code d'un côté, résultat de l'autre, rafraîchi à chaque sauvegarde.
+
+CODE EN FRANÇAIS : app.js est écrit en français (noms de fonctions, variables, champs) avec un commentaire avant chaque partie. Seuls les identifiants des éléments HTML (ex. btn-submit) et les petits noms locaux (a, b, e...) restent tels quels.
