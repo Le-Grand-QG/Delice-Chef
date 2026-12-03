@@ -259,6 +259,11 @@
   }
   // Réglages communs à toutes les pages : numéro de table, drapeau, numéro de bon, styles.
   function initialiserCommun(){
+    // Si le lien contient ?table=NN (QR code d'une table), on retient ce numéro de table.
+    var tableLien=parametres.get("table");
+    if(tableLien&&/^\d{1,2}$/.test(tableLien)){
+      etat.table=completerZeros(tableLien,2)
+    }
     // Sécurité : si une photo ne se charge pas (dossier assets absent), on affiche une assiette à la place.
     doc.addEventListener("error",function(e){
       var im=e.target;
