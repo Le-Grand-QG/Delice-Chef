@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR codes des tables – DéliceChef</title>
+<!-- Bibliothèque qui dessine le QR code (nécessite internet) -->
+<script src="https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;background:#fff8f6;color:#281810;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .carte{width:100%;max-width:440px;background:#fff;border:1px solid #f3d3c6;border-radius:20px;box-shadow:0 8px 24px #0001;padding:24px;display:flex;flex-direction:column;align-items:center;gap:18px}
+  h1{margin:0;font-size:24px;color:#943904;text-align:center}
+  p{margin:4px 0 0;font-size:14px;color:#56423a;text-align:center}
+  #qr{padding:12px;border:2px solid #ffdbcd;border-radius:16px;background:#fff}
+  label{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#56423a;margin-bottom:6px}
+  input{width:100%;box-sizing:border-box;min-height:48px;padding:0 12px;border:1px solid #ddc1b6;border-radius:10px;background:#fff1eb;font-size:16px;color:#281810}
+  .champ{width:100%}
+  .ligne{display:flex;gap:10px;width:100%;align-items:flex-end}
+  button{min-height:48px;padding:0 18px;border:0;border-radius:12px;background:#b4501e;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+  button.clair{background:#fff;color:#b4501e;border:2px solid #b4501e}
+  button.large{width:100%}
+  #lien{font-size:12px;word-break:break-all;color:#56423a;text-align:center}
+</style>
+</head>
+<body>
+<div class="carte">
+  <div>
+    <h1>QR codes des tables</h1>
+    <p>Le client scanne et arrive directement sur sa table.</p>
+  </div>
+
+  <!-- Zone où le QR code s'affiche -->
+  <div id="qr"></div>
+
+  <!-- Numéro de table : chaque table a son propre QR code -->
+  <div class="ligne">
+    <div class="champ">
+      <label for="numero-table">Numéro de table</label>
+      <input id="numero-table" type="number" min="1" max="99" value="1" inputmode="numeric">
+    </div>
+    <button type="button" id="table-suivante" class="clair">Suivante ➜</button>
+  </div>
+
+  <!-- Adresse du site : à modifier si le site change -->
+  <div class="champ">
+    <label for="adresse-site">Adresse de la page d'accueil</label>
+    <input id="adresse-site" type="text" value="https://delicechef.netlify.app/accueil.html">
+  </div>
+
+  <div id="lien"></div>
+
+  <button type="button" id="telecharger" class="large">Télécharger le QR code (PNG)</button>
+</div>
+
+<script>
+  var champTable = document.getElementById("numero-table");
+  var champAdresse = document.getElementById("adresse-site");
+  var zoneLien = document.getElementById("lien");
+
+  // Construit le lien final : adresse + ?table=NN
+  function lienFinal() {
+    var adresse = champAdresse.value.trim() || "https://delicechef.netlify.app/accueil.html";
+    var table = champTable.value.trim();
+    if (!table) return adresse;
+    return adresse + (adresse.indexOf("?") >= 0 ? "&" : "?") + "table=" + encodeURIComponent(table);
+  }
+
+  // Le QR code (avec le logo au centre ; correction d'erreur élevée pour que le logo ne gêne pas le scan)
+  var qrCode = new QRCodeStyling({
+    width: 300,
+    height: 300,
+    type: "canvas",
+    data: lienFinal(),
+    image: "assets/logo.png",
+    margin: 10,
+    qrOptions: { errorCorrectionLevel: "H" },
+    dotsOptions: { color: "#943904", type: "rounded" },
+    cornersSquareOptions: { color: "#b4501e", type: "extra-rounded" },
+    cornersDotOptions: { color: "#943904", type: "dot" },
+    backgroundOptions: { color: "#ffffff" },
+    imageOptions: { crossOrigin: "anonymous", margin: 6, imageSize: 0.3 }
+  });
+  qrCode.append(document.getElementById("qr"));
+
+  // Met à jour le QR code et le lien affiché
+  function actualiser() {
+    var lien = lienFinal();
+    zoneLien.textContent = lien;
+    qrCode.update({ data: lien });
+  }
+  actualiser();
+
+  champTable.addEventListener("input", actualiser);
+  champAdresse.addEventListener("input", actualiser);
+
+  // Passe à la table suivante (pratique pour faire toutes les tables d'affilée)
+  document.getElementById("table-suivante").addEventListener("click", function () {
+    champTable.value = (parseInt(champTable.value, 10) || 0) + 1;
+    actualiser();
+  });
+
+  // Télécharge l'image PNG, nommée avec le numéro de table
+  document.getElementById("telecharger").addEventListener("click", function () {
+    var table = champTable.value.trim() || "general";
+    qrCode.download({ name: "qrcode-table-" + table, extension: "png" });
+  });
+</script>
+</body>
+</html>
